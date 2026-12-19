@@ -1,4 +1,4 @@
-import { Mail, Phone } from "lucide-react"
+import { Instagram, Mail, Phone } from "lucide-react"
 import { GoioMobLogo } from "@/components/goio-mob-logo"
 
 export function Footer() {
@@ -43,6 +43,17 @@ export function Footer() {
                 <Phone className="h-3.5 w-3.5 text-accent-on-dark" aria-hidden="true" />
                 <a href="https://wa.me/5544999276259" target="_blank" rel="noopener noreferrer" className="transition-colors hover:text-primary-foreground">
                   (44) 99927-6259
+                </a>
+              </li>
+              <li className="flex items-center gap-2">
+                <Instagram className="h-3.5 w-3.5 text-accent-on-dark" aria-hidden="true" />
+                <a
+                  href="https://www.instagram.com/goio.mob/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="transition-colors hover:text-primary-foreground"
+                >
+                  @goio.mob
                 </a>
               </li>
             </ul>
