@@ -5,6 +5,7 @@ import { DriversSection } from "@/components/drivers-section"
 import { DataPrivacySection } from "@/components/data-privacy-section"
 import { Footer } from "@/components/footer"
 import { WhatsAppButton } from "@/components/whatsapp-button"
+import { WhatsAppExitOffer } from "@/components/whatsapp-exit-offer"
 
 export default function Home() {
   return (
@@ -18,6 +19,7 @@ export default function Home() {
       </main>
       <Footer />
       <WhatsAppButton />
+      <WhatsAppExitOffer />
     </>
   )
 }
